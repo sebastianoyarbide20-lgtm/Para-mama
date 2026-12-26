@@ -87,6 +87,10 @@ const router = createHashRouter([
       { path: 'mis-datos/lista/:id', element: <CatalogPage /> },
       { path: 'mis-datos/ficha', element: <ClientFieldsPage /> },
       { path: 'mis-datos/ajustes', element: <SettingsPage /> },
+      {
+        path: 'mis-datos/cumpleanos',
+        lazy: async () => ({ Component: (await import('./pages/misdatos/BirthdaysPage')).BirthdaysPage }),
+      },
       { path: '*', element: <NotFound /> },
     ],
   },

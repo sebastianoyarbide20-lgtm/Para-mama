@@ -81,6 +81,7 @@ export const NAV_ITEMS: NavItem[] = [
     children: [
       { to: '/mis-datos', label: 'Mis listas', match: (p) => p === '/mis-datos' || p.startsWith('/mis-datos/lista') },
       { to: '/mis-datos/ficha', label: 'Campos de la ficha', match: (p) => p === '/mis-datos/ficha' },
+      { to: '/mis-datos/cumpleanos', label: 'Cumpleaños', match: (p) => p === '/mis-datos/cumpleanos' },
       { to: '/mis-datos/ajustes', label: 'Copia y ajustes', match: (p) => p === '/mis-datos/ajustes' },
     ],
   },
@@ -104,6 +105,7 @@ function breadcrumb(path: string): string[] {
   if (path === '/mis-datos') return ['Mis datos', 'Mis listas'];
   if (path.startsWith('/mis-datos/lista')) return ['Mis datos', 'Lista'];
   if (path === '/mis-datos/ficha') return ['Mis datos', 'Campos de la ficha'];
+  if (path === '/mis-datos/cumpleanos') return ['Mis datos', 'Cumpleaños'];
   if (path === '/mis-datos/ajustes') return ['Mis datos', 'Copia y ajustes'];
   return ['Mi Cabina'];
 }

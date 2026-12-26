@@ -49,6 +49,7 @@ import {
   type DateRange,
   type PresetKey,
 } from '../../components/DateRangeFilter';
+import { BirthdayList, useBirthdaysSoon } from '../../components/Birthdays';
 import { SectionTabs } from '../../components/SectionTabs';
 import { PANEL_TABS } from '../clientas/ClientsListPage';
 
@@ -470,8 +471,21 @@ function AttentionCard({
   inactiveDays: number;
   today: string;
 }) {
+  const birthdays = useBirthdaysSoon(30);
   return (
     <Card icon={<BellRing />} tone="amber" title="Para tener en cuenta" className="flex flex-col">
+      {birthdays.length > 0 && (
+        <div className="mb-4">
+          <p className="mb-2 text-xs font-bold tracking-wide text-stone-400 uppercase">Próximos cumpleaños</p>
+          <BirthdayList items={birthdays} max={3} />
+          <Link
+            to="/mis-datos/cumpleanos"
+            className="mt-1 inline-flex items-center gap-1 text-sm font-semibold text-rosa-700 hover:text-rosa-800"
+          >
+            Ver cumpleaños y aviso en el celular <ChevronRight className="size-4" aria-hidden />
+          </Link>
+        </div>
+      )}
       <p className="mb-2 text-xs font-bold tracking-wide text-stone-400 uppercase">Próximas sesiones sugeridas</p>
       {upcoming.length === 0 ? (
         <p className="rounded-xl bg-stone-50 p-3 text-sm text-stone-500">

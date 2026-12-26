@@ -37,6 +37,7 @@ import { useToast } from '../components/ui/Feedback';
 import { Avatar } from '../components/ClientPicker';
 import { SessionSelections } from '../components/SessionCard';
 import { AnimatedNumber } from '../components/Charts';
+import { BirthdayBanner } from '../components/Birthdays';
 
 function greeting(): string {
   const h = new Date().getHours();
@@ -163,6 +164,8 @@ export function HomePage() {
           )}
         </div>
       </section>
+
+      {!isEmpty && <BirthdayBanner />}
 
       {backupDue && (
         <div className="card flex items-center gap-4 p-4 pl-5 ring-amber-200/80">

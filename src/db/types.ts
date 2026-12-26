@@ -205,10 +205,19 @@ export interface AppSettings {
   businessName: string;
   inactiveDays: number;
   lastBackupAt: string | null;
+  /** Cuántos días antes avisar de un cumpleaños (en el panel y en el calendario del celular). */
+  birthdayDaysBefore: number;
+  /** Fecha y hora en que se descargó por última vez el calendario de cumpleaños. */
+  birthdayCalendarAt: string | null;
+  /** Clientas incluidas en ese calendario («id:aaaa-mm-dd» separados por coma), para avisar si hay nuevas. */
+  birthdayCalendarKey: string;
 }
 
 export const DEFAULT_SETTINGS: AppSettings = {
   businessName: 'Mi Cabina',
   inactiveDays: 60,
   lastBackupAt: null,
+  birthdayDaysBefore: 3,
+  birthdayCalendarAt: null,
+  birthdayCalendarKey: '',
 };

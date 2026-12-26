@@ -168,6 +168,11 @@ Cigarrillo, «Embarazo / lactancia» → Condiciones del paciente).
   unidades) y en cuántas sesiones se usó cada uno. Desde ahí se **agrega un producto** nuevo y se registra rápido una
   venta («Vendí») o una compra («Compré»). También se puede crear un producto desde la ventana de carga.
 
+### Cumpleaños de clientas
+
+- Unos días antes del cumpleaños de una clienta (3 por defecto; se elige en **Mis datos → Cumpleaños**) aparece un aviso en **Inicio**, en **Panel → Para tener en cuenta** y en la ficha de la clienta (también al registrar una sesión).
+- **Aviso en el celular:** en **Mis datos → Cumpleaños** se descarga el archivo `cumpleanos-clientas.ics` y se importa una sola vez en Google Calendar (Android) o se abre en el iPhone. El celular avisa todos los años, aunque la compu esté apagada. Cuando se cargan clientas nuevas, la app lo indica y permite descargar **solo las nuevas**.
+
 ### 4. Mis datos — tus listas
 
 - **Listas para las sesiones**: Tratamientos, Aparatología y Líquidos/productos vienen con algunos ejemplos que podés

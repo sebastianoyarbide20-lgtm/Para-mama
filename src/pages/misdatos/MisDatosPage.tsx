@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { ChevronRight, ClipboardList, DatabaseBackup, ListPlus, Users } from 'lucide-react';
+import { Cake, ChevronRight, ClipboardList, DatabaseBackup, ListPlus, Users } from 'lucide-react';
 import type { Catalog } from '../../db/types';
 import { useData } from '../../hooks/useData';
 import { plural } from '../../lib/format';
@@ -120,6 +120,14 @@ export function MisDatosPage() {
               icon={<DatabaseBackup className="size-7 text-salvia-600" />}
               title="Copia de seguridad y ajustes"
               text="Exportar, importar, datos de ejemplo"
+            />
+          </li>
+          <li>
+            <Tile
+              to="/mis-datos/cumpleanos"
+              icon={<Cake className="size-7 text-rosa-600" />}
+              title="Cumpleaños de clientas"
+              text="Aviso unos días antes, también en el celular"
             />
           </li>
         </ul>
